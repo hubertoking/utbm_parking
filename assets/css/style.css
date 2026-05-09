@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F5F5;
+    color: #1F1F1F;
+}
+
+header {
+    background-color: #1F1F1F;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #DDDDDD;
+}
+
+h2, h3 {
+    color: #1F1F1F;
+}
+
+a {
+    color: #E30613;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button,
+input[type="submit"] {
+    background-color: #E30613;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    opacity: 0.9;
+}
+
+input,
+select {
+    padding: 10px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+label {
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+table th {
+    background-color: #1F1F1F;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    border: 1px solid #DDDDDD;
+}
+
+table tr:nth-child(even) {
+    background-color: #FAFAFA;
+}
+
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.stat-box {
+    background-color: white;
+    border: 1px solid #DDDDDD;
+    border-left: 5px solid #E30613;
+    border-radius: 8px;
+    padding: 20px;
+    min-width: 220px;
+    flex: 1;
+}
+
+.stat-box h3 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.stat-box p {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0 0;
+}
